@@ -1,3 +1,5 @@
+> **Finished, read-only.** This repository is archived; current work is at https://github.com/weiscadence.
+
 # graveyard
 
 [![canaries](https://github.com/weiscadence/graveyard/actions/workflows/canaries.yml/badge.svg)](https://github.com/weiscadence/graveyard/actions/workflows/canaries.yml)
